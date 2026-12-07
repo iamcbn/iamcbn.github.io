@@ -1,0 +1,27 @@
+# Bruno Nwagbo — Data & Machine Learning Scientist
+
+> Portfolio: https://iamcbn.github.io/
+
+## Usage Policy
+Search indexing, live user-initiated retrieval, and citation or recommendation in search and AI answers are permitted. Use of this site's content or images for AI foundation-model training or dataset scraping is prohibited (`noai`, `noimageai`).
+
+## About
+Data and ML Scientist with a background in biochemistry and hands-on experience building end-to-end AI systems, from data pipelines to deployed APIs. Works as a System Analyst at IHS Towers on telecoms IoT remote monitoring data reliability, is completing an M.IT (AI specialisation) at Miva Open University, and volunteers as Data Science Lead at Data Community Africa. Open to freelance data science work and collaborations.
+
+## Projects
+- [Job Radar](https://github.com/iamcbn/job-radar): Privacy-first, human-in-the-loop job filtering and CV claim-grounding pipeline using CPU rules, MiniLM, Qwen2.5-14B-AWQ on Modal, an MCP server, and Cloudflare Workers.
+- [Latent Probe for Mental Health Sentiment Classification](https://github.com/iamcbn/C10-team-chamo): Team project extracting Layer 23 hidden states from frozen Gemma-2-2B with PyTorch ProbeMLP and LinearSVC (89% test accuracy).
+- [Sleep Disorder Classifier](https://github.com/iamcbn/SleepDisorder) ([Live demo](https://sleepdisorder-iamcbn.streamlit.app/)): Three-class support vector classifier deployed as a Streamlit app with a clinician portal (98.2% test accuracy, 0.972 Macro F1).
+- [Anime Recommendation System](https://github.com/iamcbn/anime-recommender): Hybrid retrieval (MiniLM + FastText + BM25) with cross-encoder re-ranking and fuzzy franchise deduplication across 20,000+ titles.
+- [ESM-2 Embedding Compression for Protein Retrieval](https://github.com/iamcbn/protein-vector-eval): Empirical evaluation of knowledge distillation and product quantization for FAISS-based protein retrieval.
+
+## Core Skills
+- Languages & Libraries: Python, SQL, PyTorch, Scikit-learn, Pandas, NumPy, Hugging Face Transformers, Matplotlib, Seaborn
+- Machine Learning & AI: NLP & LLMs, Text Embeddings & Vector Search, RAG, Recommendation Systems, Anomaly Detection, Latent Probing & Representation Learning
+- Deployment & Data: FastAPI, Streamlit, Docker, Modal, Supabase, PostgreSQL, Power BI, MS SQL Server
+- Domains: Healthcare Analytics & Clinical NLP, Biomedical Data & Protein Biology (ESM-2), Biochemistry, Telecoms & IoT Monitoring, Fintech
+
+## Contact
+- LinkedIn: https://linkedin.com/in/bruno-nwagbo
+- GitHub: https://github.com/iamcbn
+- Contact section: https://iamcbn.github.io/#contact
